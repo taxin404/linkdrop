@@ -75,8 +75,8 @@ function SkeletonGrid({ layout }: { layout: 'grid' | 'list' }) {
     );
   }
   return (
-    <div className="grid grid-cols-2 gap-2.5">
-      {Array.from({ length: 6 }).map((_, i) => (
+    <div className="grid grid-cols-4 gap-2">
+      {Array.from({ length: 8 }).map((_, i) => (
         <div
           key={i}
           className="overflow-hidden rounded-xl border border-line bg-surface-raised"
@@ -651,7 +651,7 @@ export function LibraryView({
           <>
             <div
               className={cn(
-                isList ? 'flex flex-col gap-2' : 'grid grid-cols-2 gap-2.5',
+                isList ? 'flex flex-col gap-2' : 'grid grid-cols-4 gap-2',
               )}
             >
               {links.map((link) =>

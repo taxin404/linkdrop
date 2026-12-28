@@ -14,7 +14,7 @@ Linkdrop does not create a second bookmark database and does not duplicate Linkw
 
 ## Features
 
-- **Complete library in the popup**: grid and list views, lazy-loaded authenticated thumbnails, favicons, titles, domains, descriptions, collection, tags, favourite state and save dates.
+- **Complete library in the popup**: 800px-wide popup with a 4-column card grid and list view, lazy-loaded authenticated thumbnails, favicons, titles, domains, descriptions, collection, tags, favourite state and save dates.
 - **Search, filters and sorting**: debounced server-side search via `GET /api/v1/search`, collection/tag filters, favourites-only filter, and newest/oldest/title/best-match sorting.
 - **Nested collections**: collapsible tree, create/edit/delete, subcollections, colors, descriptions and icons, link counts, shared-collection indicators, and sharing-preserving edits.
 - **Tags**: browse, create, rename, delete, filter by tag, and searchable tag selector with create-on-type.

@@ -54,7 +54,7 @@ export async function launchExtension(): Promise<{
       '--no-sandbox',
       '--disable-dev-shm-usage',
     ],
-    viewport: { width: 440, height: 600 },
+    viewport: { width: 800, height: 600 },
   });
   let [worker] = context.serviceWorkers();
   if (!worker) {
@@ -76,7 +76,7 @@ export async function launchExtension(): Promise<{
 
 export async function openPopup(extensionId: string, context: BrowserContext): Promise<Page> {
   const page = await context.newPage();
-  await page.setViewportSize({ width: 440, height: 600 });
+  await page.setViewportSize({ width: 800, height: 600 });
   await page.goto(`chrome-extension://${extensionId}/popup.html`);
   return page;
 }

@@ -17,7 +17,7 @@ v2.18+.
   full-object link updates, collection updates that preserve sharing members,
   tags, bulk endpoints, authenticated preview thumbnails, screenshot upload and
   re-preserve.
-- Library with infinite scroll, grid/list layouts, server-side search with
+- Library in an 800px-wide popup with a 4-column grid at full card width, infinite scroll, grid/list layouts, server-side search with
   debounce and cancellation, collection/tag/favourites filters, sorting,
   persisted layout/theme/grid density/thumbnail preferences.
 - Bookmark CRUD: quick save with active-tab title/URL and page description,
