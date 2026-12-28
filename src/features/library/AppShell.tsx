@@ -248,7 +248,7 @@ export function AppShell() {
       <div className="flex min-h-0 flex-1">
         <nav
           aria-label="Primary navigation"
-          className="flex w-16 shrink-0 flex-col items-center gap-1 border-r border-line bg-surface-sunken/40 py-2"
+          className="flex w-14 shrink-0 flex-col items-center gap-1 border-r border-line bg-surface-sunken/40 py-2"
         >
           {NAV_ITEMS.filter((item) => item.view !== 'settings').map((item) => {
             const Icon = item.icon;
@@ -258,17 +258,17 @@ export function AppShell() {
                 key={item.view}
                 type="button"
                 title={item.label}
+                aria-label={item.label}
                 aria-current={active ? 'page' : undefined}
                 onClick={() => void updatePreferences({ activeView: item.view })}
                 className={cn(
-                  'focus-ring flex w-[58px] flex-col items-center gap-0.5 rounded-xl px-1 py-1.5 text-[9px] font-medium transition-colors',
+                  'focus-ring flex h-9 w-9 items-center justify-center rounded-xl transition-colors',
                   active
                     ? 'bg-brand-50 text-brand-700 dark:bg-brand-500/15 dark:text-brand-300'
                     : 'text-ink-muted hover:bg-surface-sunken hover:text-ink',
                 )}
               >
-                <Icon className="h-4 w-4" />
-                {item.label}
+                <Icon className="h-[18px] w-[18px]" />
               </button>
             );
           })}
@@ -281,17 +281,17 @@ export function AppShell() {
                 key={item.view}
                 type="button"
                 title={item.label}
+                aria-label={item.label}
                 aria-current={active ? 'page' : undefined}
                 onClick={() => void updatePreferences({ activeView: item.view })}
                 className={cn(
-                  'focus-ring flex w-[58px] flex-col items-center gap-0.5 rounded-xl px-1 py-1.5 text-[9px] font-medium transition-colors',
+                  'focus-ring flex h-9 w-9 items-center justify-center rounded-xl transition-colors',
                   active
                     ? 'bg-brand-50 text-brand-700 dark:bg-brand-500/15 dark:text-brand-300'
                     : 'text-ink-muted hover:bg-surface-sunken hover:text-ink',
                 )}
               >
-                <Icon className="h-4 w-4" />
-                {item.label}
+                <Icon className="h-[18px] w-[18px]" />
               </button>
             );
           })}
